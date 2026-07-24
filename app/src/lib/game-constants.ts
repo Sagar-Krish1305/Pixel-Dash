@@ -13,14 +13,16 @@ export const PLAYER_SMALL_H = 34
 export const PLAYER_BIG_H = 56
 
 // Base movement (before per-character overrides)
-export const GRAVITY = 2400 // px/s^2
+export const GRAVITY = 2200 // px/s^2
 export const MAX_FALL_SPEED = 900
-export const RUN_ACCEL = 2600
-export const RUN_MAX_SPEED = 300
+export const RUN_ACCEL = 3200
+export const RUN_MAX_SPEED = 340
 export const GROUND_FRICTION = 2000
 export const AIR_FRICTION = 600
-export const JUMP_IMPULSE = 820 // upward velocity applied on jump
-export const JUMP_CUT_MULTIPLIER = 0.45 // velocity kept when jump released early
+// Max jump height ~= JUMP_IMPULSE^2 / (2*GRAVITY). 980^2/4400 ~= 218px, so
+// platforms up to ~190px above the surface are comfortably reachable.
+export const JUMP_IMPULSE = 980 // upward velocity applied on jump
+export const JUMP_CUT_MULTIPLIER = 0.6 // velocity kept when jump released early
 
 // Forgiveness windows (ms)
 export const COYOTE_MS = 90
